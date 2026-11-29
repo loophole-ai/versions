@@ -1,8 +1,8 @@
 {
-  "url": "https://github.com/loophole-ai/loophole-ide/releases/download/2.2.12/Loophole-darwin-arm64-2.2.12.dmg",
-  "name": "2.2.12",
-  "version": "2.2.12",
-  "productVersion": "2.2.12",
-  "timestamp": 1795882024801,
-  "sha256hash": "591c0aff465ef7a257f0e3246f55ba42b01a1d3993dcbf84368bbd02c1589e6d"
+  "url": "https://github.com/loophole-ai/loophole-ide/releases/download/2.2.13/Loophole-darwin-arm64-2.2.13.dmg",
+  "name": "2.2.13",
+  "version": "2.2.13",
+  "productVersion": "2.2.13",
+  "timestamp": 1795942486823,
+  "sha256hash": "aba7c601694c9c541a4a26c171f325672abd30ba6f8cc9ecce6e348005aa068b"
 }
