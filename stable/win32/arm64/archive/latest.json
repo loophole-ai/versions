@@ -1,8 +1,8 @@
 {
-  "url": "https://github.com/loophole-ai/loophole-ide/releases/download/2.2.13/Loophole-win32-arm64-2.2.13.zip",
-  "name": "2.2.13",
-  "version": "2.2.13",
-  "productVersion": "2.2.13",
-  "timestamp": 1795955257406,
-  "sha256hash": "c3a4ac407f984f64a66a5a7578dd5ac9b8d26be21200b114f387c8369d0aad0a"
+  "url": "https://github.com/loophole-ai/loophole-ide/releases/download/2.2.14/Loophole-win32-arm64-2.2.14.zip",
+  "name": "2.2.14",
+  "version": "2.2.14",
+  "productVersion": "2.2.14",
+  "timestamp": 1796020036539,
+  "sha256hash": "16fa3b21fba89ca3574cdfe96d1aa44ef03e84d557e2f1e46a0e3d8f8374dac8"
 }
