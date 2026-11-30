@@ -1,8 +1,8 @@
 {
-  "url": "https://github.com/loophole-ai/loophole-ide/releases/download/2.2.14/Loophole-x64-updates-disabled-2.2.14.msi",
-  "name": "2.2.14",
-  "version": "2.2.14",
-  "productVersion": "2.2.14",
-  "timestamp": 1796020461791,
-  "sha256hash": "dc29dd8175a65aab8708f210c613990a32d5f3fb6897726f3519e9aa84a65929"
+  "url": "https://github.com/loophole-ai/loophole-ide/releases/download/2.2.15/Loophole-x64-updates-disabled-2.2.15.msi",
+  "name": "2.2.15",
+  "version": "2.2.15",
+  "productVersion": "2.2.15",
+  "timestamp": 1796062611167,
+  "sha256hash": "20cb3734ffccfee562bcaee9b2b7bd7a97fe0864160feef0bf2fd3982bc66ce2"
 }
