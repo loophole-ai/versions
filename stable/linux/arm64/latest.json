@@ -1,8 +1,8 @@
 {
-  "url": "https://github.com/loophole-ai/loophole-ide/releases/download/2.2.17/Loophole-linux-arm64-2.2.17.tar.gz",
-  "name": "2.2.17",
-  "version": "2.2.17",
-  "productVersion": "2.2.17",
-  "timestamp": 1796183322915,
-  "sha256hash": "1bfdd709a8f092691e15235ea35d5b7edd1da7535377fbaca71d383b2ca631e6"
+  "url": "https://github.com/loophole-ai/loophole-ide/releases/download/2.2.18/Loophole-linux-arm64-2.2.18.tar.gz",
+  "name": "2.2.18",
+  "version": "2.2.18",
+  "productVersion": "2.2.18",
+  "timestamp": 1796283408440,
+  "sha256hash": "b34fb2a4506cd7b8d7de50c2d4e8f55e3c00ca7cc6ed6d880ed9f2252955d55b"
 }
