@@ -1,8 +1,8 @@
 {
-  "url": "https://github.com/loophole-ai/loophole-ide/releases/download/2.2.17/LoopholeUserSetup-x64-2.2.17.exe",
-  "name": "2.2.17",
-  "version": "2.2.17",
-  "productVersion": "2.2.17",
-  "timestamp": 1796185882302,
-  "sha256hash": "11c608ecf123f391bed9848c494795fa32ad321a6f3e61eb4497ccfbea773347"
+  "url": "https://github.com/loophole-ai/loophole-ide/releases/download/2.2.18/LoopholeUserSetup-x64-2.2.18.exe",
+  "name": "2.2.18",
+  "version": "2.2.18",
+  "productVersion": "2.2.18",
+  "timestamp": 1796287441760,
+  "sha256hash": "ea1db4403057f31bed5d32f61996a2c22055a414c2a23362ca68ded04bd00dc7"
 }
